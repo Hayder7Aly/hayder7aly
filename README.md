@@ -1,85 +1,52 @@
-<div align="center">
+<h1 align="center">Hayder Aly</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Hayder+%F0%9F%91%8B;AI+Full-Stack+Engineer;I+build+agents+that+actually+ship+%F0%9F%A4%96;LLMs+%E2%80%A2+RAG+%E2%80%A2+APIs+%E2%80%A2+Cloud" alt="Typing intro" />
-
-<a href="https://hayderaly.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://linkedin.com/in/hayderaly"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://x.com/haederalee"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=Hayder7Aly&style=for-the-badge&color=8B5CF6&label=Views" />
-
-</div>
-
----
-
-### 🤖 About me
-
-I'm an **AI Full-Stack Engineer** who builds LLM-powered products end to end: the agents, the retrieval pipelines, the APIs behind them and the infrastructure that keeps them running in production.
-
-- 🧠 **Agents** with LangGraph that plan, call tools, keep memory and loop in a human when needed
-- 📚 **RAG pipelines** that turn messy documents into grounded, trustworthy answers
-- ⚙️ **Backends** in FastAPI and Node.js with streaming, queues, auth and proper observability
-- ☁️ **Deployment** with Docker, AWS and CI/CD, because a demo isn't a product
-
-> 💡 *The model is the easy part. The real work is retrieval, evals and the system around it.*
-
----
-
-### 🛠️ Tech stack
-
-**AI & LLMs**
-<p>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square" />
+<p align="center">
+  <b>AI Full-Stack Engineer</b> · I build LLM products that hold up after the demo.
 </p>
 
-**Vector DBs & Retrieval**
-<p>
-<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
-<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" />
-</p>
-
-**Backend, Data & Infra**
-<p>
-<img src="https://skillicons.dev/icons?i=python,ts,fastapi,nodejs,express,graphql,postgres,mongodb,redis,docker,aws,githubactions,linux,nextjs,react" />
+<p align="center">
+  <a href="https://hayderaly.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/hayderaly">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/haederalee">X</a> &nbsp;·&nbsp;
+  Lahore, Pakistan
 </p>
 
 ---
 
-### ⚡ How I ship AI
+### The short version
 
-```mermaid
-flowchart LR
-    A[📄 Data] --> B[✂️ Chunk + Embed] --> C[(🗂️ Vector DB)]
-    D[💬 Query] --> E{🧭 LangGraph Agent}
-    C --> E
-    E <--> F[🛠️ Tools / APIs]
-    E --> G[⚙️ FastAPI Stream] --> H[✨ App]
+Most AI projects look great in a notebook and fall apart in front of real users.
+I work on everything in between: the agents, the retrieval, the APIs and the infrastructure that turn a model into a product people can actually rely on.
+
+### What I build
+
+- **Agents** that plan, call tools, remember context and hand off to a human when they should
+- **RAG systems** that turn messy documents into answers you can trace back to a source
+- **Backends** in FastAPI and Node.js with streaming, queues, auth and real observability
+- **Deployments** on Docker and AWS with CI/CD, so shipping is routine, not an event
+
+### How I ship
+
+```text
+problem → prototype → evals → hardening → deploy → monitor → repeat
 ```
 
----
+> The model is the easy part. The real work is retrieval, evals and the system around it.
 
-### 🔭 Currently
+### Toolbox
 
-- 🧪 Building multi-agent systems with memory and human-in-the-loop
-- 📏 Getting serious about LLM evals and tracing
-- 🔌 Connecting agents to real tools through MCP
+| Area | Tools |
+| --- | --- |
+| **LLMs & Agents** | LangGraph · LangChain · LangSmith · OpenAI · Claude · Hugging Face · Ollama · MCP |
+| **Retrieval** | pgvector · Qdrant · Pinecone · ChromaDB · FAISS |
+| **Backend** | Python · FastAPI · TypeScript · Node.js · Express · GraphQL |
+| **Data** | PostgreSQL · MongoDB · Redis |
+| **Frontend** | Next.js · React |
+| **Infra** | Docker · AWS · GitHub Actions · Linux |
 
----
+### Let's talk
 
-<div align="center">
+Building something with LLMs, or stuck somewhere between prototype and production?
+I'm always up for comparing notes. Find me on [LinkedIn](https://www.linkedin.com/in/hayderaly) or [X](https://x.com/haederalee).
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Hayder7Aly&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hayder7Aly&layout=compact&theme=tokyonight&hide_border=true" />
-
-<sub>📍 Lahore, Pakistan · Got an AI idea? Let's build it. 🚀</sub>
-
-</div>
+<sub>Pinned below are the projects I'd show you first.</sub>
